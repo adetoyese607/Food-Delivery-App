@@ -59,10 +59,9 @@ class _DeliveryHomepageState extends State<DeliveryHomepage> {
           Align(child: Text('Now Deliver To Your Door Step 24/7', style: TextStyle(color: Colors.white70, fontSize: 15),)),
           SizedBox(height: 30,)
           ],
-        ),
-        ),
+),
       ),
-      
+      )
       ),
     );
   }
